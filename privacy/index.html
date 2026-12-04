@@ -23,20 +23,26 @@
 <main>
   <header>
     <img src="../assets/icon.png" alt="Prism Duel icon">
-    <div><h1><span>PRISM</span> <b>DUEL</b></h1><div class="mute">Privacy Policy · effective November 28, 2026 (version 0.2.1)</div></div>
+    <div><h1><span>PRISM</span> <b>DUEL</b></h1><div class="mute">Privacy Policy · effective December 4, 2026 (version 0.2.2)</div></div>
   </header>
   <section>
     <h2>Short version</h2>
-    <p>Prism Duel does not collect any personal information: no name, no email, no account. From version 0.2.1 the app can send anonymous usage statistics and error reports to help us improve the game. You can turn this off at any time in <b>Settings → Share anonymous usage data</b>.</p>
+    <p>Prism Duel does not collect any personal information: no name, no email, no account. If you agree, the app sends anonymous usage statistics and error reports to help us improve the game. You can change this at any time in <b>Settings → Usage data</b>.</p>
     <h2>What stays on your device</h2>
     <p>Your decks, settings (sound, music, speed) and progress are saved only on your iPhone, inside the app. They never leave your device and are removed when you delete the app.</p>
-    <h2>Anonymous usage data (from version 0.2.1)</h2>
-    <p>Unless you turn it off, the app sends anonymous usage statistics and error reports to Expo's EAS Observe service: which screens are opened, how long a session lasts, duel results (rival, level, starting HP, turns), the cards in a saved deck, tutorial progress, app version, device model and country (derived from the IP address). They carry a random install ID created by the app, never your name or contact details, are not linked to your identity, are not used for advertising or tracking, and are not sold. Expo stores them under its own privacy policy (expo.dev/privacy). Turning the setting off stops all sending and creates a new random install ID, so earlier data cannot be linked to later use.</p>
+    <h2 id="usage-data">Anonymous usage data (optional)</h2>
+    <p>From version 0.2.2, the first time you open Prism Duel the game asks whether you want to help improve it by sharing anonymous usage data. If you choose <b>Share</b>, the app sends anonymous usage statistics and error reports to <a href="https://posthog.com/privacy">PostHog</a> (EU Cloud, servers in the European Union). If you choose <b>No thanks</b>, nothing is sent, and the app's own startup and performance measurements are switched off too. Nothing is sent before you answer. You can change your choice at any time in <b>Settings → Usage data</b>.</p>
+    <p><b>What is collected:</b> which screens you open, how long you stay on each one and which screen you came from, how long a session lasts, how duels go (mode, rival, difficulty, starting life points, result, number of turns, whether you left in the middle and on which turn, both players' final life points, the ids of the cards you played, how many times you tapped something that could not be used, your longest pause during your own turn, how many times you opened card details, graveyard lists or the battle log), which cards you look at (card id and where: hand, field, deck builder, card gallery), which saved deck you use and the card ids in it, how long you stay in the deck builder and whether you saved, which settings you change, tutorial progress, which first-time steps you completed (answered the question, first tap, picked a mode and a rival, first and second duel), whether an online room could be created or joined and, if not, a short reason, the game version, and error messages from the game's own code. Each event carries a random install ID made on your device and a random session ID.</p>
+    <p><b>Anonymous totals:</b> one anonymous profile per install ID keeps a few totals (number of duels, wins and losses, your most played rival, first and latest game version, whether the tutorial was finished). It holds nothing else.</p>
+    <p><b>What is not collected:</b> your name, e-mail address, phone number, contact list, photos, precise or coarse location, advertising identifier, room codes, deck names or anything you type. Your IP address is discarded and not stored. The data is not sold, not shared with advertisers, not used for advertising or tracking, and not linked to you. Choosing <b>No thanks</b> (or turning the setting off later) also replaces the random install ID, so earlier and later data cannot be connected.</p>
+    <p><b>Version 0.2.1:</b> that version sends the same kind of anonymous usage data to Expo's EAS Observe service instead (expo.dev/privacy), including the device model and the country derived from the IP address. It can be turned off in Settings → Share anonymous usage data.</p>
+    <h2>Game Center (optional, from version 0.2.2)</h2>
+    <p>If you are signed in to Apple's Game Center on your iPhone, the app reports achievements and leaderboard scores to Game Center. This is handled by Apple under Apple's privacy policy; we receive no Game Center data. You can sign out of Game Center in the iPhone's Settings.</p>
     <h2>Online play (Play with a Friend)</h2>
     <p>Versus CPU, the tutorial and every other mode work fully offline. Only <b>Play with a Friend</b> uses the internet: it connects your device directly to your friend's device (peer to peer, WebRTC). To find each other, the app briefly contacts public signalling relays (Nostr relays, through the open-source Trystero library) and public STUN servers (Google). These see only connection set-up data, such as your IP address and the room code, as any internet connection does. After that, game moves travel directly between the two devices. There is no chat, no names are exchanged (players are shown only as YOU and FRIEND), and nothing is stored on any server. We do not run a server and receive none of this data.</p>
     <h2>What we do not do</h2>
     <ul>
-      <li>No accounts or sign-in.</li>
+      <li>No accounts or sign-in of our own (Game Center, if you use it, is Apple's).</li>
       <li>No advertising and no ad tracking.</li>
       <li>No advertising SDKs and no tracking across apps or websites. The only data sent is the anonymous usage data described above, and you can turn it off.</li>
             <li>No in-app purchases.</li>
