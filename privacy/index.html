@@ -1,63 +1,116 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prism Duel — Privacy Policy</title>
-<link rel="icon" href="../assets/icon.png">
-<style>
-  :root { color-scheme: dark; --bg: #0b0d1f; --panel: #12163a; --line: #28356f; --text: #e8ecff; --mute: #a3b1da; --cyan: #3fe0ea; --crim: #ff4d5e; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
-  header img { width: 72px; height: 72px; border-radius: 16px; image-rendering: pixelated; }
-  h1 { margin: 0; font-size: 28px; } h1 span { color: var(--cyan); } h1 b { color: var(--crim); }
-  h2 { font-size: 18px; color: var(--cyan); margin-top: 28px; }
-  p, li { color: var(--text); } .mute { color: var(--mute); }
-  section { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 8px 20px 16px; }
-  a { color: var(--cyan); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy · Prism Duel</title>
+  <meta name="description" content="How Prism Duel handles gameplay data, online matches and cloud saves, how to change privacy settings and how to request deletion.">
+  <link rel="canonical" href="https://kaanaydemir.github.io/prism-duel-site/privacy/">
+  <link rel="alternate" hreflang="tr" href="https://kaanaydemir.github.io/prism-duel-site/privacy/tr/">
+  <link rel="alternate" hreflang="en" href="https://kaanaydemir.github.io/prism-duel-site/privacy/">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="policy.css">
 </head>
-<body>
+<body id="top">
+<header>
+  <img src="../assets/icon.png" width="48" height="48" alt="">
+  <strong>PRISM <span>DUEL</span></strong>
+  <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
+</header>
 <main>
-  <header>
-    <img src="../assets/icon.png" alt="Prism Duel icon">
-    <div><h1><span>PRISM</span> <b>DUEL</b></h1><div class="mute">Privacy Policy · effective December 11, 2026 (version 0.2.3)</div></div>
-  </header>
-  <section>
-    <h2>Short version</h2>
-    <p>Prism Duel does not collect any personal information: no name, no email, no account. If you agree, the app sends anonymous usage statistics and error reports to help us improve the game. You can change this at any time in <b>Settings → Usage data</b>.</p>
-    <h2>What stays on your device</h2>
-    <p>Your decks, settings (sound, music, speed) and progress are saved only on your iPhone, inside the app. They never leave your device and are removed when you delete the app.</p>
-    <h2 id="usage-data">Anonymous usage data (optional)</h2>
-    <p>From version 0.2.2, the first time you open Prism Duel the game asks whether you want to help improve it by sharing anonymous usage data. If you choose <b>Share</b>, the app sends anonymous usage statistics and error reports to <a href="https://posthog.com/privacy">PostHog</a> (EU Cloud, servers in the European Union). If you choose <b>No thanks</b>, nothing is sent, and the app's own startup and performance measurements are switched off too. Nothing is sent before you answer. You can change your choice at any time in <b>Settings → Usage data</b>.</p>
-    <p><b>What is collected:</b> which screens you open, how long you stay on each one and which screen you came from, how long a session lasts, how duels go (mode, rival, difficulty, starting life points, result, number of turns, whether you left in the middle and on which turn, both players' final life points, the ids of the cards you played, how many times you tapped something that could not be used, your longest pause during your own turn, how many times you opened card details, graveyard lists or the battle log), which cards you look at (card id and where: hand, field, deck builder, card gallery), which saved deck you use and the card ids in it, how long you stay in the deck builder and whether you saved, which settings you change, tutorial progress, which first-time steps you completed (answered the question, first tap, picked a mode and a rival, first and second duel), whether an online room could be created or joined and, if not, a short reason, the game version, and error messages from the game's own code. Each event carries a random install ID made on your device and a random session ID.</p>
-    <p><b>Device health (from version 0.2.3, same choice):</b> to find and fix overheating, memory problems and crashes, the app also sends technical measurements of how the game runs on your iPhone: the iPhone model, iOS version, screen size, number of processor cores and amount of memory, frame rate and frame times, how much memory and processor time the game uses, the remaining memory, the thermal state, the battery level and whether Low Power Mode is on, the graphics chip name reported by the browser engine, and Apple's own crash and freeze reports for the app (MetricKit: the type of crash and the app's code location, never your data). It also sends the country of your App Store account (from Apple's StoreKit, not your location), your iPhone's language and the game's language, how many days ago the game was installed and how many times it was opened, and whether the game asked for an App Store rating.</p>
-    <p><b>Problem reports (only when you send one):</b> Settings &rarr; Report a problem sends the game's technical log of that session (what the game did and any error messages, up to 20,000 characters) together with the device details above. It is sent only when you tap Send.</p>
-    <p><b>Anonymous totals:</b> one anonymous profile per install ID keeps a few totals (number of duels, wins and losses, your most played rival, first and latest game version, whether the tutorial was finished). It holds nothing else.</p>
-    <p><b>What is not collected:</b> your name, e-mail address, phone number, contact list, photos, precise or coarse location, advertising identifier, room codes, deck names or anything you type. Your IP address is discarded and not stored. The data is not sold, not shared with advertisers, not used for advertising or tracking, and not linked to you. Choosing <b>No thanks</b> (or turning the setting off later) also replaces the random install ID, so earlier and later data cannot be connected.</p>
-    <p><b>Version 0.2.2</b> sends the usage data above without the device health details. <b>Version 0.2.1:</b> that version sends the same kind of anonymous usage data to Expo's EAS Observe service instead (expo.dev/privacy), including the device model and the country derived from the IP address. It can be turned off in Settings → Share anonymous usage data.</p>
-    <h2>Game Center (optional, from version 0.2.2)</h2>
-    <p>If you are signed in to Apple's Game Center on your iPhone, the app reports achievements and leaderboard scores to Game Center. This is handled by Apple under Apple's privacy policy; we receive no Game Center data. You can sign out of Game Center in the iPhone's Settings.</p>
-    <h2>Daily duel reminder (optional, from version 0.2.3)</h2>
-    <p>If you allow notifications, the app schedules a local reminder on your iPhone when your daily duel is ready. It is created on your device; there are no push notifications, no notification server and no data sent for it. You can turn it off in the game's Settings or in the iPhone's Settings.</p>
-    <h2>Online play (Play with a Friend)</h2>
-    <p>Versus CPU, the tutorial and every other mode work fully offline. Only <b>Play with a Friend</b> uses the internet: it connects your device directly to your friend's device (peer to peer, WebRTC). To find each other, the app briefly contacts public signalling relays (Nostr relays, through the open-source Trystero library) and public STUN servers (Google). These see only connection set-up data, such as your IP address and the room code, as any internet connection does. After that, game moves travel directly between the two devices. There is no chat, no names are exchanged (players are shown only as YOU and FRIEND), and nothing is stored on any server. We do not run a server and receive none of this data.</p>
-    <h2>What we do not do</h2>
-    <ul>
-      <li>No accounts or sign-in of our own (Game Center, if you use it, is Apple's).</li>
-      <li>No advertising and no ad tracking.</li>
-      <li>No advertising SDKs and no tracking across apps or websites. The only data sent is the anonymous usage data described above, and you can turn it off.</li>
-            <li>No in-app purchases.</li>
-    </ul>
-    <h2>Children</h2>
-    <p>The app collects no personal information from anyone, including children. Anonymous usage data can be turned off in Settings.</p>
-    <h2>Changes</h2>
-    <p>If this policy ever changes, the new version will be posted on this page with a new effective date.</p>
-    <h2>Contact</h2>
-    <p>Questions? See the <a href="../support/">support page</a>.</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Updated <time datetime="2026-12-22">December 22, 2026</time> · iPhone · Version 0.9.0</p>
+  <div class="intro">
+    <p><strong>You can play without sharing analytics.</strong> In version 0.9.0, both sharing options are off by default. Online play and friends work without an email account. Online features still exchange data to function.</p>
+    <p>Using version 0.2.x? <a href="#earlier">See what applies to your version.</a></p>
+  </div>
+  <nav aria-label="On this page">
+    <a href="#usage-data">Sharing choices</a>
+    <a href="#online">Online play</a>
+    <a href="#cloud">Cloud saves</a>
+    <a href="#notifications">Notifications</a>
+    <a href="#delete">Delete data</a>
+  </nav>
+  <p>Kaan Aydemir develops Prism Duel and is responsible for the data processing described here. Contact <a href="mailto:kaan.aydemir.iu@gmail.com">kaan.aydemir.iu@gmail.com</a> about privacy or your rights.</p>
+
+  <section id="usage-data">
+    <h2>Choose what to share in 0.9.0</h2>
+    <p class="route">Settings → Privacy → Usage data → Preferences</p>
+    <p>You can leave both options off or change them later. Save your choices. Neither choice affects access to matches or rewards.</p>
+    <h3>Gameplay</h3>
+    <p>With your permission, we use <a href="https://posthog.com/privacy">PostHog</a> to see which features players use, where they get stuck and whether they return. Events include screens and time spent, approximate tap areas on selected screens, tutorial steps, decks and card choices, match searches and results, animations, rewards, virtual currency activity and error categories.</p>
+    <p>We include random installation, session and match identifiers, timestamps, game version, language and, when available, App Store region. The installation ID lets us relate visits over time. These records are pseudonymous. We exclude player names, text you type, passwords, friend and room codes, advertising IDs and screen recordings from these events.</p>
+    <p>The same choice enables a daily count through <a href="https://supabase.com/privacy">Supabase</a>. A separate random installation code helps count each participating installation once per day. The counter stores a salted hash of this code, its last active date and daily totals.</p>
+    <h3>Performance summary</h3>
+    <p>If you also enable this option and local performance logging, PostHog receives summaries of frame rates, stutters, memory use and the thermal state reported by iOS. We use them to fix slowdowns and overheating. Detailed logs stay on the device unless you share them yourself. Builds with Expo Observe enabled may also send technical errors and startup diagnostics to <a href="https://expo.dev/privacy">Expo</a> with permission.</p>
+    <p>Turning off Gameplay stops both types of sharing, clears queued analytics on the device and resets the related identifiers. This cannot recall a request already in transit or erase records already received. See <a href="#delete">how to request deletion</a>.</p>
   </section>
+
+  <section id="online">
+    <h2>What goes online</h2>
+    <p>Decks, progress and preferences are stored on your iPhone. The game can check Supabase for current game rules, available content and notices, even when analytics is off. Once you use social features, it may also check for pending invitations and gifts.</p>
+    <h3>Friends and rankings</h3>
+    <p>Opening Friends or Rankings, or accepting an online match, can create or refresh a guest account with Supabase. A login token is stored locally. Opening Friends can create a searchable profile with an assigned username and default avatar. Choose a nickname that does not identify you.</p>
+    <p>Other players can search by your public username, including after you change it. They can see your name, avatar and any profile details you publish, such as your background and favourite card. If you join Rankings, they can see your match count, wins, biggest hit and fastest win. In 0.9.0 these rankings run within Prism Duel, independently of Game Center. To withdraw, choose <b>Rankings → Leave list</b>.</p>
+    <p>Supabase processes player IDs, friendship requests, accepted connections, blocks, invitations and reward delivery records. A friend request needs the other player's approval. Where post-match requests are available, sending one can also create a default public profile. Authorised game administrators can manage rewards and check delivery status.</p>
+    <h3>Duels</h3>
+    <ul>
+      <li><b>Random PvP.</b> Supabase matches players using temporary search and room identifiers, game version, language, queue state and an available guest ID. It relays duel messages between devices.</li>
+      <li><b>Friend rooms.</b> WebRTC uses signalling relays, including Nostr, and connection services such as Google STUN. These services and the other player may see your IP address. An invitation may carry a temporary room code.</li>
+    </ul>
+    <p>To run a duel, the devices exchange game names, moves and match state. The hosting device receives the joining player's deck list.</p>
+  </section>
+
+  <section id="cloud">
+    <h2>Optional cloud saves</h2>
+    <p>To transfer progress, you can create a separate account in Profile. Supabase Auth processes your email address, password and verification to sign you in. Your email is not displayed on your player profile.</p>
+    <p><b>Upload to cloud</b> replaces the saved copy. It can contain decks, progress, virtual balances, unlocked cards, cosmetics, achievements and records. <b>Download to device</b> restores that copy. Your social profile and friends are separate from the save.</p>
+  </section>
+
+  <section id="notifications">
+    <h2>Notifications and Live Activities</h2>
+    <p>Daily reminders are scheduled on your phone. For match alerts, if you allow notifications, the game can send a push token, language and temporary search identifier to Supabase. Expo Push Service and Apple Push Notification service deliver the alert. A temporary token hash helps prevent duplicate alerts.</p>
+    <p>Live Activities can show the search status and timer on your Lock Screen or Dynamic Island. Anyone who can see the screen may see that information. You can manage notifications and Live Activities in iPhone Settings for Prism Duel.</p>
+  </section>
+
+  <section id="retention">
+    <h2>How long information is kept</h2>
+    <ul>
+      <li>Searches expire after the configured search window. Friend invitations to a match expire after three minutes. Where enabled, the link between matched players for friend requests is valid for two hours. If the recipient has no public profile, a request can wait up to seven days. Expired records may remain until a cleanup runs.</li>
+      <li>The daily counter removes installation hashes inactive for more than 90 days and keeps 90 days of totals during routine cleanup. This period applies only to the daily counter.</li>
+      <li>Online profiles, relationships and the current cloud save can remain while you use those services, until removed or replaced. Deleting the app or signing out does not delete server records.</li>
+      <li>We keep analytics, support and technical records according to the time needed to understand usage, resolve issues, protect the service and meet legal duties. Service logs and backups can remain until their retention cycles end.</li>
+    </ul>
+  </section>
+
+  <section id="delete">
+    <h2>Remove a profile or request deletion</h2>
+    <p class="route">Profile → Friends → Profile → Remove → Delete</p>
+    <p>This removes your shared social profile, friends, invitations and ranking entry. Your guest identity, email-based game account and cloud save are separate. Removing the profile does not erase them.</p>
+    <p>To request deletion of your guest or cloud account, saved progress or other records, email <a href="mailto:kaan.aydemir.iu@gmail.com?subject=Prism%20Duel%20privacy">kaan.aydemir.iu@gmail.com</a>. Specify what you want removed. If relevant, include your player name or write from the email you registered. Never send passwords or verification codes.</p>
+    <p>We use your message and any details you choose to send to handle your request. We may need to verify ownership. We may be unable to match random analytics IDs to an email address. Some records may need to be kept for legal obligations or to resolve disputes.</p>
+  </section>
+
+  <section id="rights">
+    <h2>Who handles data and your rights</h2>
+    <p>We collect information directly from you, from the app as you play and from the services you use. We rely on your consent for optional analytics. Other legal grounds, where applicable, are performing our agreement with you to provide requested features, our legitimate interests in keeping the game secure and answering support requests, and compliance with legal duties.</p>
+    <p>Supabase hosts game data in Frankfurt. We use PostHog's EU endpoint. Providers and their service partners may process information in other countries, including the United States. Network providers can receive IP addresses, request times and other connection data. This page is hosted by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>. <a href="https://www.apple.com/legal/privacy/">Apple</a> handles App Store and iOS services under its own policy.</p>
+    <p>We do not sell player data, serve third-party ads or track you across other companies' apps or websites for advertising.</p>
+    <p>Depending on where you live, you may ask about processing, recipients and international transfers, request access, correction, deletion, restriction or a portable copy, object to processing, withdraw consent or complain to your data protection authority. Contact us using the email above.</p>
+    <p><b>Children.</b> Parents and guardians can review sharing choices with children and contact us about a child's information. Please keep real names, school and contact details out of public profiles.</p>
+  </section>
+
+  <section id="earlier">
+    <h2>Earlier versions, including 0.2.5</h2>
+    <p>Versions 0.2.x use different online features and settings. Local saves stay on the phone. Play with a Friend uses WebRTC, public Nostr relays and Google STUN. Signed-in Game Center users may share achievements and scores with Apple from 0.2.2. Daily reminders from 0.2.3 are local.</p>
+    <p>Use <b>Settings → Usage data</b> to control optional usage reports. Version 0.2.1 used Expo Observe, including device model and IP-derived country. From 0.2.2, PostHog receives consented screen, session, tutorial, duel, deck, card, progress and error events linked by random IDs.</p>
+    <p>From 0.2.3, the same choice can include device model, OS, screen and processor details, graphics hardware, memory, frame timing, thermal and battery status, App Store country, language, app use and Apple crash or freeze diagnostics. Sending a problem report can also share that session's technical log and device information.</p>
+  </section>
+  <footer>
+    Changes to this policy will appear here with an updated date.<br>
+    <a href="../support/">Support</a><a href="#top">Back to top</a><a href="tr/" lang="tr">Türkçe</a>
+  </footer>
 </main>
 </body>
 </html>

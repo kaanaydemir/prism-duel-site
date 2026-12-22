@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Gizlilik Politikası · Prism Duel</title>
+  <meta name="description" content="Prism Duel’de oyun verileri, çevrimiçi maçlar ve bulut kayıtları nasıl kullanılır? Gizlilik tercihlerini değiştirme ve veri silme yolları.">
+  <link rel="canonical" href="https://kaanaydemir.github.io/prism-duel-site/privacy/tr/">
+  <link rel="alternate" hreflang="tr" href="https://kaanaydemir.github.io/prism-duel-site/privacy/tr/">
+  <link rel="alternate" hreflang="en" href="https://kaanaydemir.github.io/prism-duel-site/privacy/">
+  <link rel="icon" href="../../assets/icon.png">
+  <link rel="stylesheet" href="../policy.css">
+</head>
+<body id="top">
+<header>
+  <img src="../../assets/icon.png" width="48" height="48" alt="">
+  <strong>PRISM <span>DUEL</span></strong>
+  <a href="../" hreflang="en" lang="en">English</a>
+</header>
+<main>
+  <h1>Gizlilik Politikası</h1>
+  <p class="meta">Son güncelleme <time datetime="2026-12-22">22 Aralık 2026</time> · iPhone · Sürüm 0.9.0</p>
+  <div class="intro">
+    <p><strong>Analiz verilerini paylaşmadan oynayabilirsiniz.</strong> 0.9.0 sürümünde iki paylaşım seçeneği de başlangıçta kapalıdır. E-posta hesabı açmadan çevrimiçi oynayabilir ve arkadaş ekleyebilirsiniz. Çevrimiçi özelliklerin çalışması için gerekli veriler yine de iletilir.</p>
+    <p>0.2.x sürümlerinden birini kullanıyorsanız <a href="#earlier">sürümünüze ilişkin bölüme geçin.</a></p>
+  </div>
+  <nav aria-label="Bu sayfada">
+    <a href="#usage-data">Paylaşım tercihleri</a>
+    <a href="#online">Çevrimiçi oyun</a>
+    <a href="#cloud">Bulut kaydı</a>
+    <a href="#notifications">Bildirimler</a>
+    <a href="#delete">Veri silme</a>
+  </nav>
+  <p>Prism Duel’in geliştiricisi ve burada açıklanan işlemler için veri sorumlusu Kaan Aydemir’dir. Gizlilik ve haklarınızla ilgili sorularınızı <a href="mailto:kaan.aydemir.iu@gmail.com">kaan.aydemir.iu@gmail.com</a> adresine gönderebilirsiniz.</p>
+
+  <section id="usage-data">
+    <h2>0.9.0 sürümünde paylaşım tercihleri</h2>
+    <p class="route">Ayarlar → Gizlilik → Kullanım verisi → Tercihler</p>
+    <p>İki seçeneği de kapalı bırakabilir veya daha sonra değiştirebilirsiniz. Seçiminizi kaydedin. Tercihleriniz maçlara katılmanızı veya ödül almanızı etkilemez.</p>
+    <h3>Oyun deneyimi</h3>
+    <p>İzin verirseniz hangi özelliklerin kullanıldığını, oyuncuların nerelerde zorlandığını ve oyuna tekrar dönüp dönmediklerini anlamak için <a href="https://posthog.com/privacy">PostHog</a> kullanırız. Açtığınız ekranlar, geçirdiğiniz süre, bazı ekranlarda dokunduğunuz yaklaşık bölgeler, eğitim adımları, deste ve kart seçimleri, rakip aramaları, maç sonuçları, animasyonlar, ödüller, oyun içi para hareketleri ve hata türleri bu kapsamdadır.</p>
+    <p>Bu kayıtlara rastgele kurulum, oturum ve maç kimlikleri, zaman, oyun sürümü, dil ve varsa App Store bölgesi eklenir. Kurulum kimliği aynı cihazdaki farklı ziyaretleri ilişkilendirmemizi sağlar. Bu nedenle kayıtlar takma kimliklidir. Oyuncu adını, yazdığınız metinleri, şifreleri, arkadaş ve oda kodlarını, reklam kimliğini veya ekran kaydını bu analizlere eklemeyiz.</p>
+    <p>Aynı seçim <a href="https://supabase.com/privacy">Supabase</a> üzerinden günlük ziyaret sayımını da açar. Katılan her kurulumu günde bir kez saymak için ayrı bir rastgele kod kullanırız. Sayaç bu kodun tek yönlü özetini, son etkinlik gününü ve günlük toplamları saklar.</p>
+    <h3>Performans özeti</h3>
+    <p>Oyun deneyimi paylaşımına ek olarak bu seçeneği ve cihazdaki performans kaydını açarsanız takılmaları ve ısınmayı azaltmak amacıyla PostHog’a kare hızı, takılmalar, bellek kullanımı ve iOS’un bildirdiği ısıl durum hakkında özetler göndeririz. Ayrıntılı günlükleri kendiniz paylaşmadıkça cihazınızda tutarız. Expo Observe’ın etkin olduğu sürümlerde izninizle <a href="https://expo.dev/privacy">Expo</a>’ya teknik hata ve açılış bilgileri de iletilebilir.</p>
+    <p>Oyun deneyimi paylaşımını kapatınca iki paylaşım da durur, cihazda bekleyen analiz kayıtları temizlenir ve ilgili kimlikler yenilenir. Bu işlem yola çıkmış bir isteği geri alamaz veya daha önce ulaşmış kayıtları silemez. <a href="#delete">Silme talebinde bulunabilirsiniz.</a></p>
+  </section>
+
+  <section id="online">
+    <h2>Çevrimiçi oyun ve paylaşılan bilgiler</h2>
+    <p>Desteleriniz, ilerlemeniz ve tercihleriniz iPhone’unuzda saklanır. Analiz paylaşımı kapalıyken de oyun güncel kuralları, kullanılabilir içerikleri ve duyuruları Supabase üzerinden kontrol edebilir. Sosyal özellikleri kullandıktan sonra bekleyen davetler ve hediyeler de kontrol edilebilir.</p>
+    <h3>Arkadaşlar ve sıralama</h3>
+    <p>Arkadaşlar veya Sıralama ekranını açtığınızda ya da çevrimiçi bir maçı kabul ettiğinizde Supabase üzerinde misafir hesabı oluşturulabilir veya mevcut oturum yenilenebilir. Oturum anahtarı cihazınızda saklanır. Arkadaşlar ekranını açmak, otomatik verilen bir kullanıcı adı ve varsayılan avatarla aranabilir bir profil oluşturabilir. Sizi gerçek hayatta tanıtmayan bir takma ad seçin.</p>
+    <p>Diğer oyuncular sizi herkese açık kullanıcı adınızla bulabilir. Adınızı değiştirirseniz yeni adınızla aranabilirsiniz. Oyuncular avatarınızı ve paylaştığınız arka plan veya favori kart gibi profil bilgilerini görebilir. Sıralamaya katılırsanız maç sayınız, galibiyetleriniz, en yüksek hasarınız ve en hızlı galibiyetiniz de görünür. 0.9.0 sürümünde bu sıralama Game Center’dan bağımsız olarak Prism Duel içinde tutulur. Ayrılmak için <b>Sıralama → Listeden çık</b> seçeneğini kullanın.</p>
+    <p>Supabase oyuncu kimliklerini, arkadaşlık isteklerini, kabul edilen arkadaşlıkları, engellemeleri, davetleri ve ödül teslim kayıtlarını işler. Arkadaşlık için karşı tarafın onayı gerekir. Maç sonrası arkadaşlık isteği özelliğinin açık olduğu sürümlerde istek gönderdiğinizde herkese açık bir profil de otomatik olarak oluşturulabilir. Yetkili oyun yöneticileri ödülleri yönetebilir ve teslim durumunu kontrol edebilir.</p>
+    <h3>Düellolar</h3>
+    <ul>
+      <li><b>Rastgele PvP.</b> Supabase oyuncuları eşleştirmek için geçici arama ve oda kimliklerini, oyun sürümünü, dili, arama durumunu ve varsa misafir kimliğini kullanır. Düello iletilerini cihazlar arasında aktarır.</li>
+      <li><b>Arkadaş odaları.</b> WebRTC bağlantısı kurulurken Nostr gibi sinyalleşme sunucuları ve Google STUN gibi bağlantı hizmetleri kullanılır. Bu hizmetler ve karşı oyuncu IP adresinizi görebilir. Davet geçici bir oda kodu içerebilir.</li>
+    </ul>
+    <p>Maçın yürütülmesi için cihazlar oyuncu adlarını, hamleleri ve maç durumunu paylaşır. Odayı yöneten cihaz, katılan oyuncunun deste listesini alır.</p>
+  </section>
+
+  <section id="cloud">
+    <h2>İsteğe bağlı bulut kaydı</h2>
+    <p>İlerlemenizi cihazlar arasında taşımak için Profil ekranında ayrı bir hesap açabilirsiniz. Supabase Auth, oturum açabilmeniz için e-posta adresinizi, şifrenizi ve doğrulama bilgilerinizi işler. E-posta adresiniz oyuncu profilinde görünmez.</p>
+    <p><b>Buluta yükle</b> mevcut bulut kaydının üzerine yazar. Bu kayıt desteleri, ilerlemeyi, oyun içi bakiyeleri, açılan kartları, kozmetik öğeleri, başarımları ve rekorları içerebilir. <b>Cihaza indir</b> bu kaydı cihazınıza geri yükler. Sosyal profiliniz ve arkadaşlarınız bu kayıttan ayrıdır.</p>
+  </section>
+
+  <section id="notifications">
+    <h2>Bildirimler ve Canlı Etkinlikler</h2>
+    <p>Günlük hatırlatıcılar telefonunuzda planlanır. Bildirim izni verirseniz rakip bulunduğunda size haber vermek için Supabase’e bildirim anahtarı, dil ve geçici arama kimliği gönderilebilir. Bildirimi Expo Push Service ve Apple’ın anlık bildirim hizmeti iletir. Aynı bildirimin tekrarlanmasını önlemek için anahtarın geçici bir özeti kullanılır.</p>
+    <p>Canlı Etkinlikler, arama durumunu ve sayacı Kilitli Ekran’da veya Dynamic Island’da gösterebilir. Ekranı gören başkaları da bu bilgileri görebilir. Bildirimleri ve Canlı Etkinlikleri iPhone ayarlarından Prism Duel için yönetebilirsiniz.</p>
+  </section>
+
+  <section id="retention">
+    <h2>Veriler ne kadar saklanır?</h2>
+    <ul>
+      <li>Rakip araması belirlenen süre sonunda, arkadaşınıza gönderdiğiniz maç daveti üç dakika sonra sona erer. Maç sonrası arkadaşlık isteği özelliği etkinse iki oyuncuyu eşleştiren kayıt iki saat geçerlidir. Alıcı henüz profil paylaşmadıysa istek en fazla yedi gün bekleyebilir. Süresi dolan kayıtlar bir sonraki temizliğe kadar kalabilir.</li>
+      <li>Günlük sayaç, düzenli temizlik sırasında 90 günden uzun süredir etkin olmayan kurulumların kod özetlerini siler ve son 90 günün toplamlarını saklar. Bu süre yalnızca günlük sayaç için geçerlidir.</li>
+      <li>Çevrimiçi profil, arkadaşlıklar ve son bulut kaydı ilgili hizmetleri kullandığınız sürece, kaldırılana veya yenisiyle değiştirilene kadar saklanabilir. Uygulamayı silmek veya oturumu kapatmak sunucudaki kayıtları silmez.</li>
+      <li>Analiz, destek ve teknik kayıtları kullanım alışkanlıklarını anlamak, sorunları çözmek, hizmeti korumak ve yasal yükümlülükleri yerine getirmek için gereken süreye göre saklarız. Hizmet günlükleri ve yedekler kendi saklama dönemleri bitene kadar kalabilir.</li>
+    </ul>
+  </section>
+
+  <section id="delete">
+    <h2>Profil kaldırma ve veri silme</h2>
+    <p class="route">Profil → Arkadaşlar → Profil → Kaldır → Sil</p>
+    <p>Bu işlem paylaşılan sosyal profilinizi, arkadaşlıklarınızı, davetlerinizi ve sıralama kaydınızı kaldırır. Misafir kimliğiniz, e-postayla açtığınız oyun hesabınız ve bulut kaydınız ayrıdır. Profili kaldırmak bunları silmez.</p>
+    <p>Misafir hesabınızın, bulut hesabınızın, kayıtlı ilerlemenizin veya diğer verilerin silinmesini istemek için <a href="mailto:kaan.aydemir.iu@gmail.com?subject=Prism%20Duel%20gizlilik">kaan.aydemir.iu@gmail.com</a> adresine yazın. Neyi silmek istediğinizi belirtin. Uygunsa oyuncu adınızı ekleyin veya kayıtlı e-posta adresinizden yazın. Şifrenizi ya da doğrulama kodunuzu asla göndermeyin.</p>
+    <p>Mesajınızı ve paylaşmayı seçtiğiniz bilgileri talebinizi yanıtlamak için kullanırız. Hesabın size ait olduğunu doğrulamamız gerekebilir. Rastgele analiz kimliklerini e-posta adresinizle eşleştiremeyebiliriz. Bazı kayıtların yasal yükümlülükler veya uyuşmazlıkların çözümü için saklanması gerekebilir.</p>
+  </section>
+
+  <section id="rights">
+    <h2>Veri işleme, aktarım ve haklarınız</h2>
+    <p>Bilgileri doğrudan sizden, oyun sırasında uygulamadan ve kullandığınız hizmetlerden elektronik ortamda alırız. İsteğe bağlı analizler için açık rızanıza dayanırız. Uygulanabildiği ölçüde diğer verileri talep ettiğiniz özellikleri sunmak için sözleşmenin ifası, hizmeti korumak ve destek taleplerini yanıtlamak için meşru menfaat ve yasal yükümlülüklerin yerine getirilmesi kapsamında işleriz.</p>
+    <p>Supabase, oyun verilerini Frankfurt’ta barındırır. PostHog’un Avrupa Birliği’ndeki veri alım hizmetini kullanırız. Hizmet sağlayıcılar ve iş ortakları bilgileri ABD dâhil başka ülkelerde işleyebilir. Ağ hizmetleri IP adresi, istek zamanı ve diğer bağlantı bilgilerini alabilir. Bu sayfa <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a> üzerinde yayımlanır. <a href="https://www.apple.com/legal/privacy/">Apple</a>, App Store ve iOS hizmetlerini kendi gizlilik politikası kapsamında yürütür.</p>
+    <p>Oyuncu verilerini satmayız, üçüncü taraf reklamları göstermeyiz ve reklam amacıyla başka şirketlerin uygulamaları veya siteleri arasında sizi takip etmeyiz.</p>
+    <p>Bulunduğunuz yere ve geçerli mevzuata göre verilerinizin işlenme amacını ve yurt içi veya dışındaki alıcılarını öğrenebilir, verilere erişim, düzeltme, silme, işlemenin kısıtlanması veya taşınabilir bir kopya talep edebilirsiniz. İşlemeye itiraz edebilir, rızanızı geri çekebilir ve yetkili veri koruma kurumuna şikâyette bulunabilirsiniz. KVKK kapsamındaki haklarınız arasında verilerinizin aktarıldığı kişilere yapılan düzeltme veya silme işlemlerinin bildirilmesini istemek, yalnızca otomatik analiz sonucu aleyhinize bir durum oluşmasına itiraz etmek ve hukuka aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep etmek de bulunur. Başvurularınızı yukarıdaki e-posta adresine iletebilirsiniz.</p>
+    <p><b>Çocuklar.</b> Ebeveynler ve yasal temsilciler paylaşım tercihlerini çocuklarla birlikte gözden geçirebilir ve çocuklarının bilgileri hakkında bize ulaşabilir. Herkese açık profillere gerçek ad, okul veya iletişim bilgisi yazmayın.</p>
+  </section>
+
+  <section id="earlier">
+    <h2>0.2.5 dâhil önceki sürümler</h2>
+    <p>0.2.x sürümlerinde çevrimiçi özellikler ve ayarlar farklıdır. Yerel oyun kaydı telefonda kalır. Arkadaşla oynama özelliği WebRTC, herkese açık Nostr sunucuları ve Google STUN kullanır. 0.2.2 sürümünden itibaren Game Center’a giriş yapanların başarımları ve puanları Apple’a gönderilebilir. 0.2.3 ile gelen günlük hatırlatıcılar cihazda çalışır.</p>
+    <p>İsteğe bağlı kullanım bildirimlerini <b>Ayarlar → Kullanım verisi</b> bölümünden yönetebilirsiniz. 0.2.1 sürümü cihaz modeli ve IP adresinden türetilen ülke bilgisiyle birlikte Expo Observe kullanıyordu. 0.2.2 ve sonrasında izin verdiğinizde PostHog’a ekran, oturum, eğitim, düello, deste, kart, ilerleme ve hata bilgileri rastgele kimliklerle gönderilir.</p>
+    <p>0.2.3 sürümünden itibaren aynı tercih cihaz modeli, işletim sistemi, ekran, işlemci, grafik donanımı, bellek, kare süreleri, ısıl durum, pil, App Store ülkesi, dil, uygulama kullanımı ve Apple’ın çökme veya donma tanılarını kapsayabilir. Sorun bildirimi gönderirseniz o oturumun teknik günlüğünü ve cihaz bilgilerini de paylaşabilirsiniz.</p>
+  </section>
+  <footer>
+    Değişiklikleri güncellenmiş tarihle bu sayfada yayımlayacağız.<br>
+    <a href="../../support/">Destek</a><a href="#top">Başa dön</a><a href="../" lang="en">English</a>
+  </footer>
+</main>
+</body>
+</html>
